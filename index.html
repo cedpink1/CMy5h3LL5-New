@@ -2,30 +2,36 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Nature Inspired Creations | SeaMyShells.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sea My Shells</title>
     <style>
-        /* Reset */
-        * {
+        /* Background Image */
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('home-background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
             margin: 0;
-            padding: 0;
-            box-sizing: border-box;
         }
 
-        body {
+        /* Header - centered */
+        header {
+            text-align: center;
+            padding: 20px 20px 0 20px;
+        }
 
-    font-family: Arial, sans-serif;
-    background-image: url('home-background.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
+        header img {
+            max-width: 100%;
+            height: auto;
+        }
 
-        /* Dropdown Banner - F7CDE4 */
-        nav {
-            background-color: #F7CDE4;
-            padding: 0;
+        header a {
+            display: inline-block;
         }
 
         nav ul {
@@ -33,6 +39,8 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
+            margin: 10px 0 0 0;
+            padding: 0;
         }
 
         nav ul li {
@@ -57,7 +65,7 @@
             background-color: #f0b0d4;
         }
 
-        /* Dropdown Content - 5FC9C5 */
+        /* Dropdown Content */
         .dropdown-content {
             display: none;
             position: absolute;
@@ -93,12 +101,13 @@
             margin: 0 auto;
         }
 
-        /* Footer */
+        /* Footer - pushed to bottom */
         footer {
             background-color: #333;
             color: #fff;
             padding: 30px 20px;
             text-align: center;
+            margin-top: auto;
         }
 
         footer h3 {
@@ -158,11 +167,11 @@
     </nav>
 
     <main>
-        <!-- Your homepage content goes here -->
         <h1>Welcome to Sea My Shells</h1>
         <p>Discover unique nature-inspired creations made with love.</p>
     </main>
-<footer>
+
+    <footer>
         <h3>Media Links</h3>
         <div class="media-links">
             <a href="https://pin.it/23uBLiOHu" target="_blank" rel="noopener noreferrer">
@@ -176,3 +185,5 @@
             </a>
         </div>
     </footer>
+</body>
+</html>
