@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nature Inspired Creations | SeaMyShells.com</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+    font-family: Arial, sans-serif;
+    background-image: url('home-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+        /* Dropdown Banner - F7CDE4 */
+        nav {
+            background-color: #F7CDE4;
+            padding: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav ul li a,
+        .dropbtn {
+            display: block;
+            padding: 15px 25px;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        nav ul li a:hover,
+        .dropbtn:hover {
+            background-color: #f0b0d4;
+        }
+
+        /* Dropdown Content - 5FC9C5 */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #5FC9C5;
+            min-width: 200px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 20px;
+            text-decoration: none;
+            display: block;
+            font-weight: normal;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #4ab5b1;
+        }
+
+        /* Show dropdown on hover */
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Main Content */
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer h3 {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .media-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .media-links a {
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+
+        .media-links a:hover {
+            transform: scale(1.1);
+        }
+
+        .media-links img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="https://www.seamyshells.com">
+            <img src="https://see.fontimg.com/api/rf5/zr8OD/NDJmNGNiZjE1ODFiNDI1M2ExYzFiNTFkZThmZTM1N2UudHRm/U2VhIE15IFNoZWxscw/super-ocean.png?r=fs&h=79&w=1000&fg=488EA5&bg=FFFFFF&tb=1&s=79"
+                 alt="Sea My Shells"
+                 width="1000"
+                 height="79">
+        </a>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="https://www.seamyshells.com">Home</a></li>
+            <li class="dropdown">
+                <button class="dropbtn">Shop ▾</button>
+                <div class="dropdown-content">
+                    <a href="/shop/nightlights">Nightlights</a>
+                    <a href="/shop/magnets">Magnets</a>
+                    <a href="/shop/car-clips">Car Clips</a>
+                    <a href="/shop/keychains-bag-charms">Keychains/Bag Charms</a>
+                    <a href="/shop/miscellaneous">Miscellaneous</a>
+                    <a href="/shop/custom-orders">Custom Orders</a>
+                </div>
+            </li>
+            <li><a href="/bio-gallery">Bio/Gallery</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Your homepage content goes here -->
+        <h1>Welcome to Sea My Shells</h1>
+        <p>Discover unique nature-inspired creations made with love.</p>
+    </main>
+<footer>
+        <h3>Media Links</h3>
+        <div class="media-links">
+            <a href="https://pin.it/23uBLiOHu" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pinterest/pinterest-original.svg" alt="Pinterest Logo">
+            </a>
+            <a href="https://www.instagram.com/seamyshells30?hvrq=dWdtcW5rb3kwdTZx&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/instagram/instagram-original.svg" alt="Instagram Logo">
+            </a>
+            <a href="https://www.tiktok.com/@seamyshells?_r=1&_t=ZP-9C95FWBZIzv" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tiktok/tiktok-original.svg" alt="TikTok Logo">
+            </a>
+        </div>
+    </footer>
