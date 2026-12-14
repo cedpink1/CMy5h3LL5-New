@@ -34,12 +34,18 @@
             display: inline-block;
         }
 
+        /* Navigation Bar - full width pink box */
+        nav {
+            background-color: #f0b0d4;
+            width: 100%;
+        }
+
         nav ul {
             list-style: none;
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            margin: 10px 0 0 0;
+            margin: 0;
             padding: 0;
         }
 
@@ -60,7 +66,7 @@
             border: none;
         }
 
-        nav ul li a:hover,
+        nav > ul > li > a:hover,
         .dropbtn:hover {
             background-color: #5FC9C5;
         }
@@ -71,7 +77,7 @@
             position: absolute;
             top: 100%;
             left: 0;
-            background-color: #f0b0d4 !important;
+            background-color: #f0b0d4;
             min-width: 200px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
             z-index: 1000;
@@ -83,10 +89,11 @@
             text-decoration: none;
             display: block;
             font-weight: normal;
+            background-color: #5FC9C5;
         }
 
         .dropdown-content a:hover {
-            background-color: #5FC9C5;
+            background-color: #5FC9C5 !important;
         }
 
         /* Show dropdown on hover */
@@ -101,10 +108,10 @@
             margin: 0 auto;
         }
 
-        /* Footer - coral color, shorter */
+        /* Footer - pink, shorter */
         footer {
             background-color: #f0b0d4;
-            color: #fff;    
+            color: #fff;
             padding: 5px 20px;
             text-align: center;
             margin-top: auto;
@@ -141,7 +148,7 @@
 <body>
     <header>
         <a href="https://www.seamyshells.com">
-            <img src="https://see.fontimg.com/api/rf5/zr8OD/NDJmNGNiZjE1ODFiNDI1M2ExYzFiNTFkZThmZTM1N2UudHRm/U2VhIE15IFNoZWxscw/super-ocean.png?r=fs&h=79&w=1000&fg=488EA5&bg=FFFFFF&tb=1&s=79"
+            <img src="https://see.fontimg.com/api/rf5/zr8OD/NDJmNGNiZjE1ODFiNDI1M2ExYzFiNTFkZThmZTM1N2UudHRm/U2VhIE15IFNoZWxscw/super-ocean.png?r=fs&h=79&w=1000&fg=5FC9C5&bg=FFFFFF&tb=1&s=79"
                  alt="Sea My Shells"
                  width="1000"
                  height="79">
