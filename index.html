@@ -4,19 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - Sea My Shells</title>
+
     <style>
-        /* Background Image */
+        html {
+            height: 100%;
+        }
+
         body {
+            min-height: 100%;
+            margin: 0;
             font-family: Arial, sans-serif;
-            background-image: url('home-background.jpg');
+            display: flex;
+            flex-direction: column;
+            background-color: #f0b0d4;
+        }
+
+        /* Dedicated background element */
+        .background-layer {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+
+            /* Updated to include 'images/' folder */
+            background-image: url('images/home-background-desktop.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            background-attachment: fixed;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-            margin: 0;
+
+            pointer-events: none;
+        }
+
+        /* Mobile: use the tall portrait image */
+        @media (max-width: 768px) {
+            .background-layer {
+                background-image: url('images/home-background-mobile.jpg');
+                background-size: cover;
+                background-position: center;
+            }
+        }
+
+        /* Keep all normal page content above the background */
+        header,
+        nav,
+        main,
+        footer {
+            position: relative;
+            z-index: 1;
         }
 
         /* Header - centered */
@@ -28,8 +61,11 @@
         header img {
             max-width: 100%;
             height: auto;
-            
-            filter: drop-shadow(2px 0 0 black) drop-shadow(-2px 0 0 black) drop-shadow(0 2px 0 black) drop-shadow(0 -2px 0 black);
+            filter:
+                drop-shadow(2px 0 0 black)
+                drop-shadow(-2px 0 0 black)
+                drop-shadow(0 2px 0 black)
+                drop-shadow(0 -2px 0 black);
         }
 
         header a {
@@ -105,9 +141,23 @@
 
         /* Main Content */
         main {
-            padding: 40px 20px;
+            padding: 40px 20px 60px;
             max-width: 1200px;
             margin: 0 auto;
+            text-align: center;
+            flex: 1;
+        }
+
+        main h1 {
+            font-family: Papyrus, fantasy;
+            margin: 0 0 10px 0;
+            font-size: 80px;
+        }
+
+        main p {
+            font-family: "Brush Script MT", cursive;
+            font-size: 48px;
+            margin: 0;
         }
 
         /* Footer - pink, shorter */
@@ -147,7 +197,10 @@
         }
     </style>
 </head>
+
 <body>
+    <div class="background-layer" aria-hidden="true"></div>
+
     <header>
         <a href="https://www.seamyshells.com">
             <img src="https://see.fontimg.com/api/rf5/zr8OD/NDJmNGNiZjE1ODFiNDI1M2ExYzFiNTFkZThmZTM1N2UudHRm/U2VhIE15IFNoZWxscw/super-ocean.png?r=fs&h=79&w=1000&fg=5FC9C5&bg=FFFFFF&tb=1&s=79"
@@ -160,8 +213,10 @@
     <nav>
         <ul>
             <li><a href="https://www.seamyshells.com">Home</a></li>
+
             <li class="dropdown">
                 <button class="dropbtn">Shop ▾</button>
+
                 <div class="dropdown-content">
                     <a href="/shop/nightlights">Nightlights</a>
                     <a href="/shop/magnets">Magnets</a>
@@ -171,6 +226,7 @@
                     <a href="/shop/custom-orders">Custom Orders</a>
                 </div>
             </li>
+
             <li><a href="/bio-gallery">Bio/Gallery</a></li>
         </ul>
     </nav>
@@ -182,13 +238,16 @@
 
     <footer>
         <h3>Media Links</h3>
+
         <div class="media-links">
             <a href="https://pin.it/23uBLiOHu" target="_blank" rel="noopener noreferrer">
                 <img src="images/pinterest-logo.png" alt="Pinterest">
             </a>
+
             <a href="https://www.instagram.com/seamyshells30?hvrq=dWdtcW5rb3kwdTZx&utm_source=qr" target="_blank" rel="noopener noreferrer">
                 <img src="images/instagram-logo.png" alt="Instagram">
             </a>
+
             <a href="https://www.tiktok.com/@seamyshells?_r=1&_t=ZP-9C95FWBZIzv" target="_blank" rel="noopener noreferrer">
                 <img src="images/tiktok-logo.png" alt="TikTok">
             </a>
